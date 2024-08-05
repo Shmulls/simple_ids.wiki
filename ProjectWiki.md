@@ -17,6 +17,6 @@
 * **UDP Flood Alerts**: The system generates alerts for UDP flood activities. Each alert provides details of the source and destination IP addresses and the port number involved in the suspicious activity.
 
 # Troubleshooting
-* **Port Conflicts**: If port 5001 is in use, modify app.run(debug=True, port=5001) in app.py to use a different port.
-* **No Data in Chart**: Ensure that the network interface specified in ids.py is correct and that the Flask server is running.
+* **Port Conflicts**: If port 5001 is in use, modify app.run(debug=True, port=5001) in 'app.py' to use a different port.
+* **No Data in Chart**: Ensure that the network interface specified in 'ids.py' is correct and that the Flask server is running.
 * **403 Forbidden Error**: Check file permissions and ensure the Flask app is correctly configured.
